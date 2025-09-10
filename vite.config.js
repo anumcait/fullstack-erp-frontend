@@ -5,9 +5,9 @@ export default defineConfig({
   plugins: [react()],
   server: {
     host: '0.0.0.0',
-    port: 5173,
+    port: 5174,
     strictPort: true,
-    origin: 'http://frontend:5173', // ✅ this replaces `allowedHosts`
+    origin: 'http://frontend:5174', // ✅ this replaces `allowedHosts`
     watch: {
       usePolling: true,
     },

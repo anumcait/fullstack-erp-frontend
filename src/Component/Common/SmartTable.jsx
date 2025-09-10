@@ -222,7 +222,7 @@ const exportToPDF = () => {
           </thead>
           <tbody>
             {pagedData.map((row) => (
-              <tr key={row.sno}>
+              <tr key={row.movement_id}>
                 {columns.filter(col => visibleColumns.includes(col.field)).map((col, colIdx) => (
                   <td key={colIdx}>
                     {col.expandable ? (
